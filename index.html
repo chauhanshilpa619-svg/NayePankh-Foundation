@@ -1,0 +1,707 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>NayePankh Foundation</title>
+
+<script src="https://cdn.tailwindcss.com"></script>
+
+<link
+rel="stylesheet"
+href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css"/>
+
+<link
+href="https://unpkg.com/aos@2.3.4/dist/aos.css"
+rel="stylesheet"/>
+
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+
+<style>
+
+body{
+font-family:'Poppins',sans-serif;
+}
+
+.gradient{
+
+background:linear-gradient(135deg,#4F46E5,#06B6D4);
+
+}
+
+.glass{
+
+background:rgba(255,255,255,.15);
+
+backdrop-filter:blur(20px);
+
+border:1px solid rgba(255,255,255,.2);
+
+}
+/* ================= DARK MODE ================= */
+
+.dark{
+    background:#0f172a;
+    color:white;
+}
+
+.dark nav{
+    background:#111827 !important;
+}
+
+.dark section{
+    background:#0f172a !important;
+}
+
+.dark h1,
+.dark h2,
+.dark h3{
+    color:white !important;
+}
+
+.dark p{
+    color:#d1d5db !important;
+}
+
+.dark .bg-white{
+    background:#1e293b !important;
+}
+
+.dark .bg-gray-100{
+    background:#1e293b !important;
+}
+
+.dark input,
+.dark textarea{
+    background:#334155;
+    color:white;
+    border:1px solid #64748b;
+}
+
+.dark footer{
+    background:black !important;
+}
+
+</style>
+
+</head>
+
+<body class="bg-slate-50">
+
+<!-- Navbar -->
+
+<nav class="fixed top-0 w-full z-50 backdrop-blur-lg bg-white/60 shadow-sm">
+
+<div class="max-w-7xl mx-auto px-8 py-4 flex justify-between items-center">
+
+<h1 class="text-3xl font-bold text-indigo-600">
+
+<i class="fa-solid fa-feather-pointed"></i>
+
+NayePankh
+
+</h1>
+
+<ul class="hidden md:flex gap-8 font-medium">
+
+<li><a href="#home">Home</a></li>
+
+<li><a href="#about">About</a></li>
+
+<li><a href="#impact">Impact</a></li>
+
+<li><a href="#initiatives">Initiatives</a></li>
+
+<li><a href="#gallery">Gallery</a></li>
+<li><a href="#contact">Contact</a></li>
+
+</ul>
+<button id="theme-toggle"
+class="text-2xl mr-4 hover:scale-110 transition">
+
+<i class="fa-solid fa-moon"></i>
+
+</button>
+
+<button class="bg-indigo-600 px-6 py-3 rounded-full text-white">
+
+Donate
+
+</button>
+
+</div>
+
+</nav>
+
+<!-- Hero -->
+
+<section
+id="home"
+class="gradient min-h-screen flex items-center">
+
+<div class="max-w-7xl mx-auto grid md:grid-cols-2 gap-16 px-8 items-center">
+
+<div data-aos="fade-right">
+
+<h1 class="text-6xl font-extrabold text-white leading-tight">
+
+Together We Create
+
+<span class="text-yellow-300">
+
+Hope
+
+</span>
+
+</h1>
+
+<p class="text-white mt-8 text-lg">
+
+Empowering communities through education,
+healthcare, food distribution and social welfare.
+
+</p>
+
+<div class="mt-10 flex gap-5">
+
+<button class="bg-white text-indigo-700 px-8 py-4 rounded-full font-semibold">
+
+Join Our Mission
+
+</button>
+
+<button class="glass px-8 py-4 rounded-full text-white">
+
+Explore Our Mission
+
+</button>
+
+</div>
+
+</div>
+
+<div
+data-aos="zoom-in">
+
+<img
+<img
+src="assets/images/hero.jpg"
+class="rounded-3xl shadow-2xl hover:scale-105 transition duration-500">
+</div>
+
+</div>
+
+</section>
+<!-- ================= ABOUT SECTION ================= -->
+
+<section id="about" class="py-24 bg-white">
+
+    <div class="max-w-7xl mx-auto px-8 grid md:grid-cols-2 gap-16 items-center">
+
+        <div data-aos="fade-right">
+
+            <img src="assets/images/about.jpg"
+                 class="rounded-3xl shadow-2xl">
+
+        </div>
+
+        <div data-aos="fade-left">
+
+            <h2 class="text-5xl font-bold mb-6">
+
+                About NayePankh Foundation
+
+            </h2>
+
+            <p class="text-gray-600 text-lg leading-8">
+
+                NayePankh Foundation is a non-profit organization dedicated to
+                transforming lives through education, healthcare, food
+                distribution, women empowerment, and community welfare.
+
+            </p>
+
+            <div class="grid grid-cols-2 gap-6 mt-10">
+
+                <div class="bg-indigo-50 rounded-2xl p-6 shadow">
+
+                    <i class="fa-solid fa-book text-4xl text-indigo-600 mb-4"></i>
+
+                    <h3 class="font-bold text-xl mb-2">Education</h3>
+
+                    <p class="text-gray-600">
+                        Helping children access quality education.
+                    </p>
+
+                </div>
+
+                <div class="bg-cyan-50 rounded-2xl p-6 shadow">
+
+                    <i class="fa-solid fa-heart text-4xl text-cyan-600 mb-4"></i>
+
+                    <h3 class="font-bold text-xl mb-2">Healthcare</h3>
+
+                    <p class="text-gray-600">
+                        Organizing medical camps and awareness drives.
+                    </p>
+
+                </div>
+
+            </div>
+
+        </div>
+
+    </div>
+
+</section>
+
+
+<!-- ================= IMPACT ================= -->
+
+<section id="impact" class="py-24 bg-indigo-600">
+
+<div class="max-w-7xl mx-auto px-8 text-center">
+
+<h2 class="text-5xl font-bold text-white mb-16">
+
+Our Impact
+
+</h2>
+
+<div class="grid md:grid-cols-4 gap-8">
+
+<div class="glass rounded-3xl p-10">
+
+<h2 class="counter text-5xl font-bold text-white"
+data-target="200000">
+
+0
+
+</h2>
+
+<p class="text-white mt-3">
+
+Lives Impacted
+
+</p>
+
+</div>
+
+<div class="glass rounded-3xl p-10">
+
+<h2 class="counter text-5xl font-bold text-white"
+data-target="500">
+
+0
+
+</h2>
+
+<p class="text-white mt-3">
+
+Volunteers
+
+</p>
+
+</div>
+
+<div class="glass rounded-3xl p-10">
+
+<h2 class="counter text-5xl font-bold text-white"
+data-target="100">
+
+0
+
+</h2>
+
+<p class="text-white mt-3">
+
+Campaigns
+
+</p>
+
+</div>
+
+<div class="glass rounded-3xl p-10">
+
+<h2 class="counter text-5xl font-bold text-white"
+data-target="20">
+
+0
+
+</h2>
+
+<p class="text-white mt-3">
+
+Cities Reached
+
+</p>
+
+</div>
+
+</div>
+
+</div>
+
+</section>
+
+
+
+<!-- ================= INITIATIVES ================= -->
+
+<section id="initiatives" class="py-24 bg-slate-50">
+
+<div class="max-w-7xl mx-auto px-8">
+
+<h2 class="text-5xl font-bold text-center mb-16">
+
+Our Initiatives
+
+</h2>
+
+<div class="grid md:grid-cols-4 gap-8">
+
+<div class="bg-white rounded-3xl p-8 shadow-xl hover:-translate-y-3 hover:shadow-2xl transition duration-500 hover:scale-105 duration-300">
+
+<i class="fa-solid fa-school text-5xl text-indigo-600 mb-6"></i>
+
+<h3 class="text-2xl font-bold mb-4">
+
+Education
+
+</h3>
+
+<p class="text-gray-600">
+
+Supporting children's education through books,
+scholarships and learning resources.
+
+</p>
+
+</div>
+
+<div class="bg-white rounded-3xl p-8 shadow-lg hover:scale-105 duration-300">
+
+<i class="fa-solid fa-utensils text-5xl text-orange-500 mb-6"></i>
+
+<h3 class="text-2xl font-bold mb-4">
+
+Food Distribution
+
+</h3>
+
+<p class="text-gray-600">
+
+Providing nutritious meals to underprivileged
+families.
+
+</p>
+
+</div>
+
+<div class="bg-white rounded-3xl p-8 shadow-lg hover:scale-105 duration-300">
+
+<i class="fa-solid fa-briefcase-medical text-5xl text-red-500 mb-6"></i>
+
+<h3 class="text-2xl font-bold mb-4">
+
+Healthcare
+
+</h3>
+
+<p class="text-gray-600">
+
+Free health camps and awareness programs.
+
+</p>
+
+</div>
+
+<div class="bg-white rounded-3xl p-8 shadow-lg hover:scale-105 duration-300">
+
+<i class="fa-solid fa-people-group text-5xl text-green-500 mb-6"></i>
+
+<h3 class="text-2xl font-bold mb-4">
+
+Women Empowerment
+
+</h3>
+
+<p class="text-gray-600">
+
+Helping women become financially independent.
+
+</p>
+
+</div>
+
+</div>
+
+</div>
+
+</section>
+<!-- ================= GALLERY ================= -->
+
+<section id="gallery" class="py-24 bg-gray-100">
+
+    <div class="max-w-7xl mx-auto px-8">
+
+        <h2 class="text-5xl font-bold text-center mb-4">
+            Gallery
+        </h2>
+
+        <p class="text-center text-gray-600 mb-16">
+            Moments that inspire change and create hope.
+        </p>
+
+        <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8">
+
+            <img src="assets/images/gallery1.jpg"
+                 class="rounded-3xl shadow-xl hover:scale-105 transition duration-300 cursor-pointer">
+
+            <img src="assets/images/gallery2.jpg"
+                 class="rounded-3xl shadow-xl hover:scale-105 transition duration-300 cursor-pointer">
+
+            <img src="assets/images/gallery3.jpg"
+                 class="rounded-3xl shadow-xl hover:scale-105 transition duration-300 cursor-pointer">
+
+            <img src="assets/images/gallery4.jpg"
+                 class="rounded-3xl shadow-xl hover:scale-105 transition duration-300 cursor-pointer">
+
+            <img src="assets/images/gallery5.jpg"
+                 class="rounded-3xl shadow-xl hover:scale-105 transition duration-300 cursor-pointer">
+
+            <img src="assets/images/gallery6.jpg"
+                 class="rounded-3xl shadow-xl hover:scale-105 transition duration-300 cursor-pointer">
+
+        </div>
+
+    </div>
+
+</section>
+<section class="py-20 bg-gradient-to-r from-indigo-600 to-cyan-500 text-white">
+
+    <div class="max-w-5xl mx-auto text-center px-8">
+
+        <h2 class="text-5xl font-bold mb-6">
+
+            Together, We Can Change Lives
+
+        </h2>
+
+        <p class="text-xl mb-8">
+
+            Join our mission to empower communities through education,
+            healthcare, and social welfare.
+
+        </p>
+
+        <a href="#contact"
+           class="bg-white text-indigo-700 px-8 py-4 rounded-full font-semibold hover:bg-gray-100 transition">
+
+            Become a Volunteer
+
+        </a>
+
+    </div>
+
+</section>
+
+
+
+<!-- ================= CONTACT ================= -->
+
+<section id="contact" class="py-24 bg-white">
+
+<div class="max-w-3xl mx-auto px-8">
+
+<h2 class="text-5xl font-bold text-center mb-12">
+
+Contact Us
+
+</h2>
+
+<form class="space-y-6">
+
+<input
+type="text"
+placeholder="Your Name"
+class="w-full p-4 rounded-xl border">
+
+<input
+type="email"
+placeholder="Your Email"
+class="w-full p-4 rounded-xl border">
+
+<textarea
+rows="6"
+placeholder="Message"
+class="w-full p-4 rounded-xl border"></textarea>
+
+<button
+class="w-full bg-indigo-600 text-white py-4 rounded-xl text-lg hover:bg-indigo-700">
+
+Send Message
+
+</button>
+
+</form>
+
+</div>
+
+</section>
+
+
+
+<<footer class="bg-slate-900 text-white py-16">
+
+<div class="max-w-7xl mx-auto px-8 grid md:grid-cols-4 gap-10">
+
+<div>
+
+<h2 class="text-3xl font-bold mb-4">
+
+NayePankh Foundation
+
+</h2>
+
+<p class="text-gray-400">
+
+Empowering communities through education,
+healthcare and social welfare initiatives.
+
+</p>
+
+</div>
+
+<div>
+
+<h3 class="text-xl font-semibold mb-4">
+
+Quick Links
+
+</h3>
+
+<ul class="space-y-2">
+
+<li><a href="#home" class="hover:text-cyan-400">Home</a></li>
+
+<li><a href="#about" class="hover:text-cyan-400">About</a></li>
+
+<li><a href="#impact" class="hover:text-cyan-400">Impact</a></li>
+
+<li><a href="#gallery" class="hover:text-cyan-400">Gallery</a></li>
+
+<li><a href="#contact" class="hover:text-cyan-400">Contact</a></li>
+
+</ul>
+
+</div>
+
+<div>
+
+<h3 class="text-xl font-semibold mb-4">
+
+Contact
+
+</h3>
+
+<p class="text-gray-400">
+
+📍 Uttar Pradesh, India
+
+</p>
+
+<p class="text-gray-400 mt-2">
+
+📧 info@nayepankh.org
+
+</p>
+
+<p class="text-gray-400 mt-2">
+
+📞 +91 9876543210
+
+</p>
+
+</div>
+
+<div>
+
+<h3 class="text-xl font-semibold mb-4">
+
+Follow Us
+
+</h3>
+
+<div class="flex gap-5 text-2xl">
+
+<a href="#" class="hover:text-blue-500">
+
+<i class="fab fa-facebook"></i>
+
+</a>
+
+<a href="#" class="hover:text-pink-500">
+
+<i class="fab fa-instagram"></i>
+
+</a>
+
+<a href="#" class="hover:text-blue-400">
+
+<i class="fab fa-linkedin"></i>
+
+</a>
+
+<a href="#" class="hover:text-red-500">
+
+<i class="fab fa-youtube"></i>
+
+</a>
+
+</div>
+
+</div>
+
+</div>
+
+<hr class="border-gray-700 my-10">
+
+<p class="text-center text-gray-500">
+
+© 2026 NayePankh Foundation . All Rights Reserved.
+
+</p>
+
+</footer>
+
+<!-- AOS -->
+
+<script src="https://unpkg.com/aos@2.3.4/dist/aos.js"></script>
+
+<script>
+
+AOS.init({
+
+duration:1000,
+
+once:true
+
+});
+
+</script>
+
+<script src="script.js"></script>
+<button
+id="topBtn"
+class="hidden fixed bottom-6 right-6 bg-indigo-600 text-white p-4 rounded-full shadow-2xl">
+
+<i class="fas fa-arrow-up"></i>
+
+</button>
+
+</body>
+
+</html>
